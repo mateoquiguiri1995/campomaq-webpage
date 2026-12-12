@@ -2,7 +2,7 @@
 Bronze ingestion: SQL Server → Supabase bronze tables.
 
 Usage:
-  python run.py                                            # incremental (last run + 15 min safety)
+  python run.py                                            # incremental (last run + 5 min safety)
   python run.py --start-date 2022-01-01 --end-date 2026-05-14  # historical backfill
   python run.py --transactional                            # date-filtered tables only
   python run.py --dimension                                # full-extract tables only
